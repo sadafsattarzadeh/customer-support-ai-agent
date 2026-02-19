@@ -6,7 +6,7 @@ import os
 
 load_dotenv()
 
-api_key = os.getenv("OPENAI_API_KEY")
+api_key = os.getenv("GOOGLE_API_KEY")
 llm = ChatGoogleGenerativeAI(model="gemini-3-flash-preview", api_key=api_key)
 
 
