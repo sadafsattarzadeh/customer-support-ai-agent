@@ -1,72 +1,50 @@
-\# Customer Support AI Agent
+# Customer Support AI Agent
 
-
-
-\*\*AI-powered multi-agent customer support system using LangChain and Retrieval-Augmented Generation (RAG).\*\*
-
-
+**AI‑powered multi‑agent customer support system using LangChain and Retrieval‑Augmented Generation (RAG).**
 
 ---
 
+## Overview
 
+This repository contains a customer support AI agent built with a multi‑agent architecture that:
 
-\## Features
-
-
-
-\### Multi-Agent Framework
-
-\- \*\*Greeter \& Orchestrator:\*\* Identifies customer intent and routes them to the right agent.  
-
-\- \*\*Problem Solver:\*\* Offers retention strategies (discounts, payment pauses, replacements).  
-
-\- \*\*Processor:\*\* Handles cancellations and updates customer accounts.  
-
-
-
-\### Tool Integration
-
-\- `get\_customer\_data(email)` – Fetches customer profile from CSV.  
-
-\- `calculate\_retention\_offer(tier, reason)` – Generates personalized offers using business rules.  
-
-\- `update\_customer\_status(customer\_id, action)` – Logs account changes and cancellations.  
-
-
-
-\### RAG Implementation
-
-\- Retrieves relevant information from company policy documents (Return Policy, Care+ Benefits, Tech Support Guide).  
-
-\- Ensures accurate and context-aware responses.  
-
-
-
-\### LLM Integration
-
-\- Uses Google Gemini with structured prompts for consistent responses.  
-
-
-
-\### Workflow Management
-
-\- LangChain/LangGraph orchestrates agent communication and state management.  
-
-\- Handles error recovery and fallback routing.  
-
-
+- Identifies customer intent
+- Routes requests to specialized agents
+- Uses RAG for policy document lookup
+- Integrates tools for customer data and retention actions
 
 ---
 
+## Features
 
+### Multi‑Agent Framework
 
-\## Getting Started
+- **Greeter & Orchestrator:** Detects intent and orchestrates agents.  
+- **Problem Solver:** Suggests tailored retention offers.  
+- **Processor:** Processes account updates and cancellations.
 
+### Tool Integration
 
+- `get_customer_data(email)` — Fetches customer profile.  
+- `calculate_retention_offer(tier, reason)` — Generates retention offer.  
+- `update_customer_status(customer_id, action)` — Applies account changes.
 
-1\. \*\*Clone the repository\*\*  
+### RAG + LLM
 
+- Loads company policies (e.g., Return Policy, Care+ Benefits).  
+- Ensures context‑aware responses.  
+- Uses a free LLM (e.g., Google Gemini) with structured prompts.
 
+### Workflow Orchestration
+
+- LangChain handles agent communication and state.  
+- Includes fallback routing and error handling.
+
+---
+
+## Setup
+
+### 1. Clone the repository
 
 cd customer-support-ai-agent
 
